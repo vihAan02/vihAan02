@@ -1,0 +1,4 @@
+.DS_Store
+.claude/
+tools/video2ascii/grab
+tools/video2ascii/raster_text
